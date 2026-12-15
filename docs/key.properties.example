@@ -1,0 +1,4 @@
+storePassword=<كلمة مرور المخزن>
+keyPassword=<كلمة مرور المفتاح>
+keyAlias=upload
+storeFile=/المسار/الكامل/medicazone-upload.jks
