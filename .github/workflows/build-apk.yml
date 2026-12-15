@@ -34,7 +34,10 @@ jobs:
       - run: flutter pub get
 
       - name: App icon (Medicazone logo)
-        run: dart run flutter_launcher_icons
+        run: |
+          # Only the Android project exists here, so skip the iOS icons
+          sed -i 's/^  ios: true/  ios: false/' pubspec.yaml
+          dart run flutter_launcher_icons
 
       - name: Analyze
         run: flutter analyze --no-fatal-infos --no-fatal-warnings
